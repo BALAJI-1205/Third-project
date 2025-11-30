@@ -1,0 +1,138 @@
+:root{
+    --yellow:#ffC54D;
+    --red:crimson;
+    --green:#53bf9d;
+    --white:whitesmoke;
+}
+body,h2{
+    margin:0;
+}
+.landing{
+    background-image:url(../image/pexels-marlein-topciu-16021268.jpg);
+    background-size: cover;
+    background-position:center;
+    height:100vh;
+}
+header a{
+    text-decoration: none;
+    color:yellow;
+    padding:1.3em;
+    min-width: 120px;
+}
+header{
+    display: flex;
+    flex-wrap: wrap;
+}
+#logo{
+    flex:3;
+    font-size: 1.25em;
+    color:aqua;
+    text-indent:3.5em;
+    min-width:260px;
+}
+nav{
+    flex:2;
+    display: flex;
+    align-items: center;
+}
+nav a{
+    flex:2;
+}
+nav a:hover{
+    color:#53bf9d
+}
+.maintext{
+    display: flex;
+    margin-top: 1em;
+    flex-direction: column;
+    height:70vh;
+    justify-content:center;
+    padding: 0.75em;
+}
+.tag1{
+    color:rgb(8, 8, 8);
+    font-size: 2.5em;
+    font-weight: bolder;
+    font-style: italic;
+}
+.tag2{
+    font-size:1.5em;
+    color: rgb(0, 0, 0);
+    padding-left:3%;
+    
+}
+.callus{
+    color:black;
+    flex:1;
+    padding-left:3%;
+
+}
+.maintext div{
+    margin-top:1em;
+}
+.maintext button{
+    width:20vw;
+    height:7vh;
+    margin-top: 2em;
+    font-size: 1em;
+    border-radius: 7px;
+    background-color:#1a9b41;
+    color: azure;
+    border:1px solid black;
+    
+}
+.menu{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    background-color: rgb(58, 57, 56);
+color: aliceblue;
+
+}
+#menuheading,#locheading{color: red;
+    font-size:2.1em ;
+    background-color:rgb(58, 57, 56);
+    display: flex;
+    justify-content: center;
+}
+.menu th{
+    color: var(--green);
+    font-size: 1em;
+}
+table{
+    width:100%;
+    padding: 1em;
+}
+.menu tr{
+    display: flex;
+    justify-content: center;
+    margin-top:.5em;
+}
+.menu td:nth-child(1){
+    flex: 1;
+    justify-self:left;
+}
+.menu td:nth-child(2){
+    flex: 1;
+    justify-self:right;
+}
+.locations{
+    background-color: rgb(58, 57, 56);
+    color: beige; display: flex;
+    justify-content: center;
+}
+.locations h2{
+    color: #53bf9d;
+    margin-bottom:.5em;  
+}
+.locations div{
+    flex: 1;
+    padding:1.5em;
+}
+#copyright{
+    background-color: rgb(77, 72, 72);
+    color: beige;
+    padding:.5em;
+}
+header nav i{
+    margin-right: .5em;
+}
